@@ -104,42 +104,10 @@ NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào kh�
 ## 4. Xác định các miền giá trị cho các trường
 ## 5. Chuẩn hóa CSDL, 3NF
 ## 6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
+<p align="center">
+  <img src="https://github.com/Kiren855/Group-4/blob/main/Model/DatabaseModels/luoc-do-csdl.png" alt="Lược đồ cơ sở dữ liệu">
+</p>
 
-Thực thể: User
-* UserID (Primary key)
-* UserName
-* Role (Project Manager, Developer, Tester)
-* EmailAddress
-
-Thực thể: TestingType
-
-* TestingTypeID (Primary key)
-* TestingTypeName
-
-Thực thể: ErrorType
-
-* ErrorTypeID (Primary key)
-* ErrorTypeName
-
-Thực thể: Project
-
-* ProjectID (Primary key)
-* ProjectName
-* ParticipantUserID (Foreign key referencing User.UserID)
-
-Thực thể: Error
-
-* ErrorID (Primary key)
-* ErrorName
-* Description
-* ResponsibleDeveloperID (Foreign key referencing User.UserID)
-* StepsToReproduce
-* ExpectedResult
-* ActualResult
-* IllustrativeImage
-* PriorityLevel (High, Medium, Low)
-* Status (Error, Cancel, Pending, Tested, Closed)
-* ProjectID (Foreign key referencing Project.ProjectID)
 # Web Developments:
 1. Technologies
 Front end:
