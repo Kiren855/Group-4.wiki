@@ -33,7 +33,7 @@ NF2: các thuộc tính không khóa phải phụ thuộc trực tiếp hoặc g
 NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào khóa chính
 
 # Analysis
-1. Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
+## 1. Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
 <details>
   <summary>Thực thể: Người dùng (User)</summary>
     <ul>
@@ -89,19 +89,21 @@ NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào kh�
     </ul>
 </details>
 
-2. Quan hệ giữa các thực thể
+## 2. Quan hệ giữa các thực thể
 * Mối quan hệ 1-nhiều giữa Dự án và Người dùng(Mỗi dự án có một hay nhiều người quản trị dự án, lập trình viên và kiểm thử viên)
 * Mối quan hệ n-nhiều giữa Dự án và Lỗi (Mỗi dự án có thể có nhiều lỗi)
 * Mối quan hệ 1-1 giữa Lỗi và Người dùng (Mỗi lỗi được gán cho một người dùng lập trình viên chịu trách nhiệm)
-3. Xác định các trường khóa của các thực thể
+
+## 3. Xác định các trường khóa của các thực thể
 * Người dùng: ID
 * Loại kiểm thử: ID
 * Loại lỗi: ID
 * Dự án: ID
 * Lỗi: ID
-4. Xác định các miền giá trị cho các trường
-5. Chuẩn hóa CSDL, 3NF
-6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
+
+## 4. Xác định các miền giá trị cho các trường
+## 5. Chuẩn hóa CSDL, 3NF
+## 6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
 
 Thực thể: User
 * UserID (Primary key)
