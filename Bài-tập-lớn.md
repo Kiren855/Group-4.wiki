@@ -34,60 +34,52 @@ NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào kh�
 
 # Analysis
 ## 1. Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
-<details>
-  <summary>Thực thể: Người dùng (User)</summary>
-    <ul>
-        <li>ID (Khóa chính)</li>
-        <li>Tên người dùng</li>
-        <li>Vai trò (Quản trị dự án, Lập trình viên, Kiểm thử viên)</li>
-        <li>Địa chỉ email</li>
-    </ul>
-</details>
+#### Thực thể "Người dùng" (Users): 
+- userId: id người dùng
+- username: tên tài khoản
+- email: địa chỉ email
+- password: mật khẩu
+- role: quyền hệ thống
 
-<details>
-  <summary>Thực thể: Loại kiểm thử (TestingType)</summary>
-    <ul>
-        <li>ID (Khóa chính)</li>
-        <li>Tên loại kiểm thử</li>
-    </ul>
-</details>
+#### Thực thể "Dự án" (Projects):
+- projectId: id dự án
+- name_project: tên dự án
+- description: mô tả dự án
 
-<details>
-  <summary>Thực thể: Loại lỗi (ErrorType)</summary>
-    <ul>
-        <li>ID (Khóa chính)</li>
-        <li>Tên loại lỗi</li>
-    </ul>
-</details>
+#### Thực thể "Loại kiểm thử" (TestingTypes):
+- testingTypeId: id loại kiểm thử
+- testingType: tên loại kiểm thử
 
-<details>
-  <summary>Thực thể: Dự án (Project)</summary>
-    <ul>
-        <li>ID (Khóa chính)</li>
-        <li>Tên dự án</li>
-        <li>ID người tham gia dự án (Tham chiếu đến thực thể Người dùng)</li>
-    </ul>
-</details>
+#### Thực thể "Loại lỗi" (ErrorTypes):
+- errorTypeId: id loại lỗi
+- errorType: tên loại lỗi
 
-<details>
-  <summary>Thực thể: Lỗi (Error)</summary>
-    <ul>
-        <li>ID (Khóa chính)</li>
-        <li>Tên lỗi</li>
-        <li>Mô tả</li>
-        <li>ID (Khóa chính)</li>
-        <li>Tên lỗi</li>
-        <li>Mô tả</li>
-        <li>Lập trình viên chịu trách nhiệm (Tham chiếu đến thực thể Người dùng)</li>
-        <li>Mô tả các bước để tái tạo lỗi</li>
-        <li>Kết quả mong đợi</li>
-        <li>Kết quả thực tế</li>
-        <li>Ảnh minh họa</li>
-        <li>Mức độ ưu tiên (Cao, Trung bình, Thấp)</li>
-        <li>Trạng thái (Error, Cancel, Pending, Tested, Closed)</li>
-        <li>Dự án (Tham chiếu đến thực thể Dự án)</li>
-    </ul>
-</details>
+#### Thực thể "Lỗi" (Errors):
+- ErrorID: id lỗi
+- ErrorName: tên lỗi
+- Description: mô tả lỗi
+- ResponsibleDeveloperID: người chịu trách nhiệm
+- UserCreatedID: người tạo lỗi
+- StepsToReproduce: các bước để tái tạo lỗi
+- ExpectedResult: kết quả mong đợi
+- ActualResult: kết quả thực tế
+- IllustrativeImage: ảnh minh hoạ
+- PriorityLevel: mức độ ưu tiên
+- Status: trạng thái
+- ProjectID: dự án liên quan
+- ErrorTypeID: loại lỗi
+- TestingTypeID: loại kiểm thử
+
+#### Thực thể "Vai trò dự án" (roleProjects):
+- roleId: id vai trò dự án
+- role: tên vai trò ("DEV", "TESTER", "PM")
+
+#### Thực thể "Người dùng trong dự án" (userProjects):
+- id: id người dùng dự án
+- projectId: id dự án
+- userId: id người dùng
+- roleProject: vai trò trong dự án
+- isActive: trạng thái hoạt động
 
 ## 2. Quan hệ giữa các thực thể
 * Mối quan hệ 1-nhiều giữa Dự án và Người dùng(Mỗi dự án có một hay nhiều người quản trị dự án, lập trình viên và kiểm thử viên)
