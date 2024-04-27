@@ -145,6 +145,13 @@ NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào kh�
 </table>
 
 ## 4. Xác định các miền giá trị cho các trường
+| Trường                     | Miền giá trị                                                               |
+| ------------------------- | --------------------------------------------------------------------------- |
+| role (Users)         | 'USER', 'ADMIN'                                                              |
+| PriorityLevel (Errors)       | 'HIGH', 'MEDIUM', 'LOW'                                                   |
+| Status (Errors)              | 'ERROR', 'PENDING', 'CANCEL', 'TESTED', 'CLOSED'                          |
+| isActive (UserProjects) | 'YES', 'NO'                                                                  |
+
 ## 5. Chuẩn hóa CSDL, 3NF
 ## 6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
 <p align="center">
