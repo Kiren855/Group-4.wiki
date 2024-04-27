@@ -88,11 +88,61 @@ NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào kh�
 - Mỗi người dùng (Users) có thể tạo và chịu trách nhiệm cho nhiều lỗi (Errors).
 
 ## 3. Xác định các trường khóa của các thực thể
-* Người dùng: ID
-* Loại kiểm thử: ID
-* Loại lỗi: ID
-* Dự án: ID
-* Lỗi: ID
+
+<table>
+    <thead>
+        <tr>
+            <th>Thực thể</th>
+            <th>Khóa chính</th>
+            <th>Khóa ngoại</th>
+            <th>Tham chiếu</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Users</td>
+            <td>userId</td>
+            <td align="center">-</td>
+            <td align="center">-</td>
+        </tr>
+        <tr>
+            <td>Projects</td>
+            <td>projectId</td>
+            <td align="center">-</td>
+            <td align="center">-</td>
+        </tr>
+        <tr>
+            <td>TestingTypes</td>
+            <td>testingTypeId</td>
+            <td align="center">-</td>
+            <td align="center">-</td>
+        </tr>
+        <tr>
+            <td>ErrorTypes</td>
+            <td>errorTypeId</td>
+            <td align="center">-</td>
+            <td align="center">-</td>
+        </tr>
+        <tr>
+            <td>RoleProjects</td>
+            <td>roleId</td>
+            <td align="center">-</td>
+            <td align="center">-</td>
+        </tr>
+        <tr>
+            <td>Errors</td>
+            <td>ErrorID</td>
+            <td>ProjectID <br> ErrorTypeID <br> TestingTypeID</td>
+            <td>ProjectID -> Projects.projectId <br> ErrorTypeID -> ErrorTypes.errorTypeId <br> TestingTypeID -> TestingTypes.testingTypeId</td>
+        </tr>
+        <tr>
+            <td>UserProjects</td>
+            <td>id</td>
+            <td>projectId <br> userId <br> roleProject</td>
+            <td>projectId -> Projects.projectId <br> userId -> Users.userId <br> roleProject -> RoleProjects.roleId</td>
+        </tr>
+    </tbody>
+</table>
 
 ## 4. Xác định các miền giá trị cho các trường
 ## 5. Chuẩn hóa CSDL, 3NF
