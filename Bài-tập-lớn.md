@@ -82,9 +82,10 @@ NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào kh�
 - isActive: trạng thái hoạt động
 
 ## 2. Quan hệ giữa các thực thể
-* Mối quan hệ 1-nhiều giữa Dự án và Người dùng(Mỗi dự án có một hay nhiều người quản trị dự án, lập trình viên và kiểm thử viên)
-* Mối quan hệ n-nhiều giữa Dự án và Lỗi (Mỗi dự án có thể có nhiều lỗi)
-* Mối quan hệ 1-1 giữa Lỗi và Người dùng (Mỗi lỗi được gán cho một người dùng lập trình viên chịu trách nhiệm)
+- Mỗi người dùng (Users) có thể tham gia vào nhiều dự án (Projects) và mỗi dự án (Projects) có thể có nhiều người dùng (Users) với nhiều vai trò (RoleProjects) khác nhau.
+- Mỗi dự án (Projects) có thể có nhiều lỗi (Errors).
+- Mỗi loại lỗi (ErrorTypes) và mỗi loại kiểm thử (TestingTypes) có thể được sử dụng trong nhiều lỗi (Errors).
+- Mỗi người dùng (Users) có thể tạo và chịu trách nhiệm cho nhiều lỗi (Errors).
 
 ## 3. Xác định các trường khóa của các thực thể
 * Người dùng: ID
