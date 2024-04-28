@@ -158,7 +158,7 @@ CSDL đã chuẩn hóa đến mức thứ ba (Third Normal Form - 3NF) với cá
 ## 6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
 [Link database](https://github.com/Kiren855/Group-4/blob/main/database/schema.sql)
 <p align="center">
-  <img src="https://github.com/Kiren855/Group-4/blob/main/Model/DatabaseModels/luoc-do-csdl.png" alt="Lược đồ cơ sở dữ liệu">
+  <img src="https://github.com/Kiren855/Group-4/blob/main/database/luoc-do-csdl.png" alt="Lược đồ cơ sở dữ liệu">
 </p>
 
 # Web Developments:
