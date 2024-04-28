@@ -153,7 +153,10 @@ NF3: các thuộc tính không khóa phải phụ thuộc trực tiếp vào kh�
 | isActive (UserProjects) | 'YES', 'NO'                                                                  |
 
 ## 5. Chuẩn hóa CSDL, 3NF
+CSDL đã chuẩn hóa đến mức thứ ba (Third Normal Form - 3NF) với các bảng riêng biệt chứa thông tin không trùng lặp và các khóa chính, khóa ngoại được sử dụng để xác định mối quan hệ giữa các bảng.
+
 ## 6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
+[Link database](https://github.com/Kiren855/Group-4/blob/main/database/schema.sql)
 <p align="center">
   <img src="https://github.com/Kiren855/Group-4/blob/main/Model/DatabaseModels/luoc-do-csdl.png" alt="Lược đồ cơ sở dữ liệu">
 </p>
